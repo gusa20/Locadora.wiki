@@ -44,4 +44,5 @@ Exemplo de resposta:
   "nome": "Josias Prado",
   "dataAdesao": "2013-01-12T00:00:00",
   "_statusCliente": 1
-}```
+}
+```
