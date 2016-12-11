@@ -1,6 +1,4 @@
-Welcome to the Locadora wiki!
-
-Trabalho de db/redes/Gomi para tirar uma notinha bem massa (e salvar o nabo da p1 de redes).
+Trabalho de Redes Fase 2 - Aplicação Real
 
 # Tecnologias utilizadas
 ### Web
@@ -10,6 +8,7 @@ Trabalho de db/redes/Gomi para tirar uma notinha bem massa (e salvar o nabo da p
 * ASP.NET Web-Api
 
 ### Mobile
-* Completa aqui pra nois, Lucas
+* App Nativo Java com HTTPURLRequester
+* Tratamento de JSONS
 
-Miguelar mais algumas coisas aqui, mas estamos no rush do macaco loco e não tá vindo a criatividade...
+Apesar da simplicidade, a ideia do aplicativo é integrar as duas partes (web e mobile) do projeto, de modo a mais se aproximar do mundo real. O git do projeto mobile se encontra em: https://github.com/LucasArthur94/LocadoraRedes
